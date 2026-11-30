@@ -29,3 +29,5 @@ Whole-page thumbnails at 80 DPI hide hairlines, dash patterns, font weight, and 
 5. **Weight/emphasis inventory.** Enumerate bold/italic/underlined runs visible in GT (including CJK) and confirm the same emphasis in the output — weight differences must be checked on the high-DPI crops, not thumbnails.
 
 `magick` is ImageMagick 7 only. On ImageMagick 6 drop it: `convert input.png -crop ...`, `compare -metric AE ...`. `scripts/compare_render.py` resolves this itself.
+
+In a configured Beads Rust workspace, use `br where` to locate the local task tracker. Use `br ready` to list unblocked tasks. Use GitHub issue numbers in pull requests.
